@@ -1,0 +1,15 @@
+{
+  "name": "hermetic-laws-skills",
+  "description": "One skill that applies the seven Hermetic Principles to software engineering",
+  "owner": {
+    "name": "HermeticOrmus",
+    "url": "https://github.com/HermeticOrmus"
+  },
+  "plugins": [
+    {
+      "name": "hermetic-laws-skills",
+      "source": "./",
+      "description": "One skill that applies the seven Hermetic Principles to software engineering decisions"
+    }
+  ]
+}

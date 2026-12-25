@@ -1,0 +1,12 @@
+{
+  "name": "hermetic-laws-skills",
+  "description": "One skill that applies the seven Hermetic Principles to software engineering decisions",
+  "author": {
+    "name": "HermeticOrmus",
+    "url": "https://github.com/HermeticOrmus"
+  },
+  "homepage": "https://github.com/HermeticOrmus/hermetic-laws-skills",
+  "repository": "https://github.com/HermeticOrmus/hermetic-laws-skills",
+  "license": "MIT",
+  "keywords": ["hermetic", "first-principles", "engineering", "decision-making", "skills"]
+}
