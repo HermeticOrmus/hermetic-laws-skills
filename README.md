@@ -21,6 +21,8 @@
 
 > *"As above, so below; as below, so above."* — The Kybalion (1908)
 
+Install it with one line: see [Install](#install).
+
 ## Why this exists
 
 Most engineering decisions are made by pattern-matching. "We did this last time." "Everyone uses X." Pattern-matching is fine until the patterns stop fitting. When the pattern fails, you need first principles to reason from.
@@ -45,15 +47,49 @@ Full content: [`CLAUDE.md`](CLAUDE.md). Worked engineering examples: [`EXAMPLES.
 
 ## Install
 
-### As a project CLAUDE.md
+### One line, as a Claude Code plugin
+
+```bash
+claude plugin install hermetic-laws-skills --marketplace HermeticOrmus/hermetic-laws-skills
+```
+
+This adds the repo as a plugin marketplace and installs its one plugin, which carries the skill in [`skills/hermetic-laws/`](skills/hermetic-laws/). Claude Code lists it as `hermetic-laws-skills:hermetic-laws`.
+
+If your Claude Code does not know `--marketplace`, the same install in two steps:
+
+```bash
+claude plugin marketplace add HermeticOrmus/hermetic-laws-skills
+claude plugin install hermetic-laws-skills@hermetic-laws-skills
+```
+
+### One line, with the skills CLI
+
+```bash
+npx skills add HermeticOrmus/hermetic-laws-skills -g -a claude-code -y
+```
+
+This copies the skill to `~/.claude/skills/hermetic-laws`. To see what the repo holds before you install:
+
+```bash
+npx skills add HermeticOrmus/hermetic-laws-skills --list
+```
+
+### By hand
+
+The fallback when you want no tool in between.
+
+As a project `CLAUDE.md`:
 
 ```bash
 curl -o CLAUDE.md https://raw.githubusercontent.com/HermeticOrmus/hermetic-laws-skills/main/CLAUDE.md
 ```
 
-### As a Claude Code skill
+As a Claude Code skill:
 
-The same content as an installable skill: [`skills/hermetic-laws/`](skills/hermetic-laws/).
+```bash
+git clone https://github.com/HermeticOrmus/hermetic-laws-skills.git
+mkdir -p ~/.claude/skills && cp -r hermetic-laws-skills/skills/hermetic-laws ~/.claude/skills/
+```
 
 ### In Cursor
 
